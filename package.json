@@ -1,0 +1,24 @@
+{
+  "name": "inside-the-engine",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Watch a SQL engine execute your query: tokens, AST, plan, B-tree pages, WAL, rows.",
+  "homepage": "https://aphoe4x.github.io/inside-the-engine/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Aphoe4x/inside-the-engine.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "verify": "node scripts/verify-trace.mjs"
+  },
+  "dependencies": {
+    "buffer": "^6.0.3"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
+}
