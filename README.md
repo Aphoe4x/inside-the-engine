@@ -4,6 +4,7 @@
 
 [![Live demo](https://img.shields.io/badge/live-demo-0972d5?style=flat-square)](https://aphoe4x.github.io/inside-the-engine/)
 [![No server](https://img.shields.io/badge/runs-100%25%20in%20your%20browser-187a42?style=flat-square)](#how-it-works)
+[![CI](https://github.com/Aphoe4x/inside-the-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Aphoe4x/inside-the-engine/actions/workflows/ci.yml)
 
 ![Inside the Engine showing a primary-key seek, its plan, and the pages read](docs/screenshot.png)
 
