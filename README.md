@@ -5,6 +5,8 @@
 [![Live demo](https://img.shields.io/badge/live-demo-0972d5?style=flat-square)](https://aphoe4x.github.io/inside-the-engine/)
 [![No server](https://img.shields.io/badge/runs-100%25%20in%20your%20browser-187a42?style=flat-square)](#how-it-works)
 
+![Inside the Engine showing a primary-key seek, its plan, and the pages read](docs/screenshot.png)
+
 Type a query and follow it through a database engine written from scratch:
 the lexer, the AST, the query planner, the B-tree pages it reads, the WAL
 frames a write produces, and finally the rows. Nothing is faked or replayed —
